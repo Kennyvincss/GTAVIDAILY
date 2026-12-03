@@ -16,6 +16,7 @@ import { ARTICLES as D_2026_11_28 } from "./2026-11-28";
 import { ARTICLES as D_2026_11_29 } from "./2026-11-29";
 import { ARTICLES as D_2026_11_30 } from "./2026-11-30";
 import { ARTICLES as D_2026_12_01 } from "./2026-12-01";
+import { ARTICLES as D_2026_12_03 } from "./2026-12-03";
 
 export const DAILY_BATCHES: { addedOn: string; articles: StarterArticle[] }[] = [
   // DAILY_BATCHES
@@ -28,4 +29,5 @@ export const DAILY_BATCHES: { addedOn: string; articles: StarterArticle[] }[] = 
   { addedOn: "2026-11-29", articles: D_2026_11_29 },
   { addedOn: "2026-11-30", articles: D_2026_11_30 },
   { addedOn: "2026-12-01", articles: D_2026_12_01 },
+  { addedOn: "2026-12-03", articles: D_2026_12_03 },
 ];
